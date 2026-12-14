@@ -1,0 +1,10 @@
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Section "essays" }}<p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>{{ end }}
+  {{ .Content }}
+</article>
+{{ if eq .Section "essays" }}
+<aside class="after">Thoughts? Reply on {{ range first 2 site.Params.social }}<a href="{{ .url }}">{{ .name }}</a> {{ end }}— <a href="{{ "/" | relURL }}">all essays</a></aside>
+{{ end }}
+{{ end }}

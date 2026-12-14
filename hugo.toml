@@ -1,0 +1,46 @@
+baseURL = "https://christopheracree.com/"
+locale = "en-US"
+title = "Christopher Acree"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  tagline = "Machine learning researcher working on microscopy and biology. Boston."
+  description = "Essays by Christopher Acree on machine learning, microscopy and science."
+
+# Social links shown under your name. Delete a line to hide it.
+[[params.social]]
+  name = "X"
+  url = "https://x.com/AcreeChris"
+[[params.social]]
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/in/caacree/"
+[[params.social]]
+  name = "GitHub"
+  url = "https://github.com/caacree"
+[[params.social]]
+  name = "Scholar"
+  url = "https://scholar.google.com/citations?user=z_zUf5IAAAAJ"
+[[params.social]]
+  name = "RSS"
+  url = "/index.xml"
+
+[menus]
+  [[menus.main]]
+    name = "Essays"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 2
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML"]
+
+[services.rss]
+  limit = 50
+
+[markup.goldmark.renderer]
+  unsafe = true
