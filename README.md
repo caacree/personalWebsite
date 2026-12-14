@@ -32,17 +32,12 @@ Preview locally with `hugo server -D` (install Hugo with `brew install hugo`).
 2. Repository name: `christopheracree.com`. Visibility: **Public**. Leave "Add a README", .gitignore and license unticked.
 3. Click **Create repository**.
 
-### 2. Push the site
-In Terminal:
+### 2. Get the code on your computer
+The site is already pushed to https://github.com/caacree/personalWebsite. To work on it locally:
 
 ```
-cd ~/Documents/personal_website/site
-rm -f .github/workflows/.probe; mkdir -p .github/workflows && mv deploy.yml .github/workflows/   # first time only
-git init -b main
-git add .
-git commit -m "First version of the site"
-git remote add origin https://github.com/caacree/christopheracree.com.git
-git push -u origin main
+cd ~/Documents/personal_website
+git clone https://github.com/caacree/personalWebsite.git site
 ```
 
 ### 3. Turn on Pages
