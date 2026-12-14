@@ -27,16 +27,15 @@ Preview locally with `hugo server -D` (install Hugo with `brew install hugo`).
 
 ## One-time setup (GitHub Pages)
 
-### 1. Create the repository
-1. Go to https://github.com/new while signed in as `caacree`.
-2. Repository name: `christopheracree.com`. Visibility: **Public**. Leave "Add a README", .gitignore and license unticked.
-3. Click **Create repository**.
+### 1. Repository
+Done: https://github.com/caacree/personalWebsite (public).
 
 ### 2. Get the code on your computer
 The site is already pushed to https://github.com/caacree/personalWebsite. To work on it locally:
 
 ```
 cd ~/Documents/personal_website
+mv site site_old   # only if an older copy without git is there
 git clone https://github.com/caacree/personalWebsite.git site
 ```
 
