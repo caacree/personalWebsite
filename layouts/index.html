@@ -5,16 +5,16 @@
   {{ partial "social.html" . }}
 </section>
 <section>
-  <h2>Essays</h2>
-  {{ $essays := where site.RegularPages "Section" "essays" }}
-  {{ if $essays }}
+  <h2>Writings</h2>
+  {{ $posts := where site.RegularPages "Section" "writings" }}
+  {{ if $posts }}
   <ul class="posts">
-    {{ range $essays.ByDate.Reverse }}
+    {{ range $posts.ByDate.Reverse }}
     <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
     {{ end }}
   </ul>
   {{ else }}
-  <p class="muted">First essay coming soon.</p>
+  <p class="muted">First piece coming soon.</p>
   {{ end }}
 </section>
 {{ end }}

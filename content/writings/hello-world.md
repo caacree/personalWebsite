@@ -8,7 +8,7 @@ This is a sample essay so you can see how a post looks. It's marked `draft: true
 
 ## Writing a new essay
 
-Make a new file in `content/essays/`, like `my-first-essay.md`, with this at the top:
+Make a new file in `content/writings/`, like `my-first-essay.md`, with this at the top:
 
 ```
 ---

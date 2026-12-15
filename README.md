@@ -1,10 +1,10 @@
 # christopheracree.com
 
-A minimal Hugo site: your name, social links, a list of essays, and an About page. GitHub Pages hosts it for free.
+A minimal Hugo site: your name, social links, a list of writings, and an About page. GitHub Pages hosts it for free.
 
-## Write an essay
+## Write a post
 
-1. Make a new file in `content/essays/`, like `my-essay.md`.
+1. Make a new file in `content/writings/`, like `my-essay.md`.
 2. Put this at the top, then write in Markdown below it:
 
    ```

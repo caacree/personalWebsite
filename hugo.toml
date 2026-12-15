@@ -6,7 +6,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   tagline = "Machine learning researcher working on microscopy and biology. Boston."
-  description = "Essays by Christopher Acree on machine learning, microscopy and science."
+  description = "Writings by Christopher Acree on machine learning, microscopy and science."
 
 # Social links shown under your name. Delete a line to hide it.
 [[params.social]]
@@ -16,9 +16,6 @@ disableKinds = ["taxonomy", "term"]
   name = "LinkedIn"
   url = "https://www.linkedin.com/in/caacree/"
 [[params.social]]
-  name = "GitHub"
-  url = "https://github.com/caacree"
-[[params.social]]
   name = "Scholar"
   url = "https://scholar.google.com/citations?user=z_zUf5IAAAAJ"
 [[params.social]]
@@ -27,7 +24,7 @@ disableKinds = ["taxonomy", "term"]
 
 [menus]
   [[menus.main]]
-    name = "Essays"
+    name = "Writings"
     pageRef = "/"
     weight = 1
   [[menus.main]]
